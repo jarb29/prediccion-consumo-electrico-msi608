@@ -1,0 +1,27 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+
+# Keras Tuner (resultados de la búsqueda de hiperparámetros, regenerables)
+kt_search/
+
+# Salidas generadas por scripts/predict.py
+reports/pronostico_*.csv
+reports/pronostico_*.png
+
+# Nota: models/ y reports/figures/ SÍ se versionan:
+# contienen el modelo final entregable y las figuras del informe.

@@ -1,0 +1,126 @@
+{
+  "best_model": "MLP",
+  "subs": [
+    "AJAHUEL",
+    "BUIN",
+    "CHENA",
+    "CNAVIA",
+    "ELSALTO",
+    "FLORIDA",
+    "LOSALME"
+  ],
+  "sub2idx": {
+    "AJAHUEL": 0,
+    "BUIN": 1,
+    "CHENA": 2,
+    "CNAVIA": 3,
+    "ELSALTO": 4,
+    "FLORIDA": 5,
+    "LOSALME": 6
+  },
+  "LOOKBACK": 336,
+  "HORIZON": 168,
+  "STRIDE": 24,
+  "seq_feats": [
+    "consumo_s",
+    "hora_sin",
+    "hora_cos",
+    "dow_sin",
+    "dow_cos",
+    "mes_sin",
+    "mes_cos",
+    "es_finde"
+  ],
+  "metrics": [
+    {
+      "Modelo": "MLP",
+      "MAE": 37.267,
+      "RMSE": 76.741,
+      "R2": 0.894,
+      "nRMSE": 0.325,
+      "Params": 743492,
+      "Tiempo_s": 16.4,
+      "Mejora_MAE_vs_base": 0.0
+    },
+    {
+      "Modelo": "Seasonal-naïve",
+      "MAE": 37.273,
+      "RMSE": 77.213,
+      "R2": 0.893,
+      "nRMSE": 0.327,
+      "Params": 0,
+      "Tiempo_s": 0.0,
+      "Mejora_MAE_vs_base": 0.0
+    },
+    {
+      "Modelo": "BiLSTM",
+      "MAE": 37.832,
+      "RMSE": 76.755,
+      "R2": 0.894,
+      "nRMSE": 0.326,
+      "Params": 139972,
+      "Tiempo_s": 333.0,
+      "Mejora_MAE_vs_base": -0.015
+    },
+    {
+      "Modelo": "GRU",
+      "MAE": 38.037,
+      "RMSE": 77.469,
+      "R2": 0.892,
+      "nRMSE": 0.329,
+      "Params": 44740,
+      "Tiempo_s": 34.1,
+      "Mejora_MAE_vs_base": -0.021
+    },
+    {
+      "Modelo": "Transformer-tuned",
+      "MAE": 38.337,
+      "RMSE": 77.488,
+      "R2": 0.892,
+      "nRMSE": 0.329,
+      "Params": 50180,
+      "Tiempo_s": 196.1,
+      "Mejora_MAE_vs_base": -0.029
+    },
+    {
+      "Modelo": "CNN-LSTM",
+      "MAE": 39.012,
+      "RMSE": 77.582,
+      "R2": 0.892,
+      "nRMSE": 0.329,
+      "Params": 65156,
+      "Tiempo_s": 24.1,
+      "Mejora_MAE_vs_base": -0.047
+    },
+    {
+      "Modelo": "LSTM",
+      "MAE": 39.342,
+      "RMSE": 78.337,
+      "R2": 0.89,
+      "nRMSE": 0.332,
+      "Params": 49220,
+      "Tiempo_s": 45.0,
+      "Mejora_MAE_vs_base": -0.056
+    },
+    {
+      "Modelo": "Transformer",
+      "MAE": 39.503,
+      "RMSE": 78.254,
+      "R2": 0.89,
+      "nRMSE": 0.332,
+      "Params": 119556,
+      "Tiempo_s": 580.2,
+      "Mejora_MAE_vs_base": -0.06
+    },
+    {
+      "Modelo": "CNN1D",
+      "MAE": 40.57,
+      "RMSE": 79.594,
+      "R2": 0.886,
+      "nRMSE": 0.338,
+      "Params": 46564,
+      "Tiempo_s": 9.0,
+      "Mejora_MAE_vs_base": -0.088
+    }
+  ]
+}
